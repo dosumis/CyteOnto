@@ -1,0 +1,15 @@
+T cell
+B cell
+macrophage
+dendritic cell
+NK cell
+neutrophil
+monocyte
+CD4+ T cell
+CD8+ T cell
+plasma cell
+memory B cell
+regulatory T cell
+eosinophil
+basophil
+mast cell

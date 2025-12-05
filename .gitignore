@@ -9,3 +9,6 @@ tmp/
 *.npz
 *.npz.meta
 *.json
+.ipynb_checkpoints/
+.idea/
+.DS_store
