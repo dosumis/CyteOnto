@@ -6,9 +6,9 @@ tmp/
 .pytest_cache/
 *.csv
 *.owl
-*.npz
+#*.npz
 *.npz.meta
-*.json
+#*.json
 .ipynb_checkpoints/
 .idea/
 .DS_store
