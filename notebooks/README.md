@@ -2,6 +2,17 @@
 
 A quick guide to the notebooks in this directory.
 
+## CL Primary Label Lookup
+
+Notebooks use `cl_primary_labels.json` for displaying Cell Ontology primary labels (not synonyms).
+
+**To refresh the lookup from OLS4:**
+```bash
+python generate_cl_lookup.py
+```
+
+This fetches the latest primary labels directly from OLS4 API (currently 3,496 terms). The script filters for Cell Ontology terms where `is_defining_ontology` is true.
+
 ## CyteOnto Tutorials
 
 - [quick_tutorial.ipynb](quick_tutorial.ipynb): Intro tutorial showing basic CyteOnto setup and mapping workflow.
